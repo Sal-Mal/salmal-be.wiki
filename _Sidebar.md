@@ -11,7 +11,8 @@
 # 🛠 기술
 
 - 아키텍처
-- 사용한 기술
+- REST DOCS
 - CI & CD 
+- QueryDSL
 
 # 📚 API DOCS
