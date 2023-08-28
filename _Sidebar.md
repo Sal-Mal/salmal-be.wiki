@@ -1,1 +1,16 @@
-.
+🏠 [HOME](https://github.com/Sal-Mal/salmal-be/wiki)
+
+- 프로젝트 빌드 및 실행 방법
+
+🧑‍💻 개발 컨벤션
+
+- Git 브랜치
+- 코드 스타일
+- 예외 처리 방식 및 예외 코드
+
+🛠 기술
+
+- 사용한 기술
+- CI & CD 
+
+📚 API DOCS
