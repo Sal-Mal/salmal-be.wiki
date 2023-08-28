@@ -10,7 +10,7 @@
 
 # 🛠 기술
 
-- 아키텍처
+- INFRA
 - REST DOCS
 - CI & CD 
 - QueryDSL
