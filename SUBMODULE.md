@@ -23,7 +23,7 @@ AWS 계정 정보, DB 계정 정보, JWT 관련 정보 등 애플리케이션에
 ### 2. 서브 모듈 연동
 
 ```
-git add submodule [서브모듈 URL]
+git add submodule [서브모듈 URL] [폴더 생성 위치]
 ```
 ![image](https://github.com/Sal-Mal/salmal-be/assets/53935439/c3ecce89-44e3-4a56-9066-f5d24da5fd1b)
 
@@ -31,5 +31,16 @@ git add submodule [서브모듈 URL]
 
 ![image](https://github.com/Sal-Mal/salmal-be/assets/53935439/dd24f6e2-0019-4d9a-8d98-49eebef9a619)
 
+## 관리
 
-### 3. 서브 모듈 이동
+### 서브 모듈 포함 clone 하기
+ 
+```
+$ git clone --recurse-submodules https://github.com/devHudi/super-repository.git
+```
+
+### 서브 최신 커밋 내역 가져오기
+
+```
+$ git submodule update --remote
+```
