@@ -11,7 +11,7 @@
 # 🛠 기술
 
 - INFRA
-- Submodule
+- [Submodule](https://github.com/Sal-Mal/salmal-be/wiki/SUBMODULE)
 - [REST DOCS]()
 - CI & CD 
 - QueryDSL
