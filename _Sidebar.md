@@ -10,10 +10,11 @@
 
 # 🛠 기술
 
-- INFRA
+- 아키텍처
 - [Submodule](https://github.com/Sal-Mal/salmal-be/wiki/SUBMODULE)
 - [REST DOCS]()
 - CI & CD 
 - QueryDSL
+- 테스트 방법
 
 # 📚 API DOCS
