@@ -11,7 +11,8 @@
 # 🛠 기술
 
 - INFRA
-- REST DOCS
+- Submodule
+- [REST DOCS]()
 - CI & CD 
 - QueryDSL
 
