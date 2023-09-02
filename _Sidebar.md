@@ -14,7 +14,7 @@
 - [Submodule](https://github.com/Sal-Mal/salmal-be/wiki/SUBMODULE)
 - flyway
 - REST DOCS
-- CI & CD 
+- [CI & CD](https://github.com/Sal-Mal/salmal-be/wiki/CI-(-%EC%A7%80%EC%86%8D%EC%A0%81-%ED%86%B5%ED%95%A9-))
 - QueryDSL
 - 테스트 방법
 
