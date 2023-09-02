@@ -12,6 +12,7 @@
 
 - 아키텍처
 - [Submodule](https://github.com/Sal-Mal/salmal-be/wiki/SUBMODULE)
+- flyway
 - REST DOCS
 - CI & CD 
 - QueryDSL
