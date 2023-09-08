@@ -147,6 +147,17 @@ sudo service codedeploy-agent start
 
 ### 3. EC2에 IAM 역할 부여하기
 
+> EC2 에서 `S3, CodeDeploy` 권한을 부여받아 사용할 수 있도록 IAM 권한 사용자를 생성한다.
+
+- 역할 만들기
+
+아래의 권한을 가지는 `CodeDeploy-S3-Role` 이라는 이름의 `역할`을 생성한다.
+
+![image](https://github.com/Sal-Mal/salmal-be/assets/53935439/d7b79bd3-3b70-4fb7-8976-3aa82111b467)
+
+
+- 역할 부여하기
+
 ### 4. CodeDeploy 어플리케이션 생성
 
 
