@@ -19,4 +19,4 @@
 - 테스트 방법
 
 # 📚 API DOCS
-# 협업 일지
+# [협업 기록](https://github.com/Sal-Mal/salmal-be/wiki/%ED%98%91%EC%97%85-%EB%B0%8F-%EB%8C%80%ED%99%94-%EC%9D%BC%EC%A7%80)
